@@ -1,0 +1,13 @@
+{
+  "name": "ckpool-ui",
+  "version": "0.1.0",
+  "description": "CKPool metrics tracker and UI",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CKPool Matrix</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="backdrop"></div>
+    <div class="scanlines"></div>
+    <main class="wrap">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">CKPOOL METRICS</div>
+          <h1 class="title">Matrix Signal</h1>
+        </div>
+        <div class="meta">
+          <div class="chip">
+            <span class="chip-label">Address</span>
+            <span id="address" class="chip-value">--</span>
+          </div>
+          <div class="chip">
+            <span class="chip-label">Total Mined</span>
+            <span id="total-mined" class="chip-value">--</span>
+          </div>
+          <div class="chip">
+            <span class="chip-label">Last Sync</span>
+            <span id="last-sync" class="chip-value">--</span>
+          </div>
+          <div class="chip">
+            <span class="chip-label">Status</span>
+            <span id="status" class="chip-value">--</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="winner-banner">
+        <div class="winner-kicker">Winner</div>
+        <div id="winner-value" class="winner-value">--</div>
+        <div class="winner-meta">
+          <span id="winner-label">Best Ever Share</span>
+          <span id="winner-updated">--</span>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat-card">
+          <div class="stat-label">Account Value</div>
+          <div id="account-value" class="stat-value">--</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Workers</div>
+          <div id="workers" class="stat-value">--</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Shares</div>
+          <div id="shares" class="stat-value">--</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Auth</div>
+          <div id="authorised" class="stat-value">--</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Data Points</div>
+          <div id="data-count" class="stat-value">--</div>
+        </div>
+      </section>
+
+      <section class="knobs">
+        <div class="knob-card" data-key="bestshare">
+          <div class="knob-label">Best Share</div>
+          <div class="knob-ring">
+            <svg viewBox="0 0 120 120">
+              <circle class="track" cx="60" cy="60" r="46"></circle>
+              <circle class="progress" cx="60" cy="60" r="46"></circle>
+            </svg>
+            <div class="knob-value" id="bestshare">--</div>
+          </div>
+        </div>
+        <div class="knob-card" data-key="bestever">
+          <div class="knob-label">Best Ever</div>
+          <div class="knob-ring">
+            <svg viewBox="0 0 120 120">
+              <circle class="track" cx="60" cy="60" r="46"></circle>
+              <circle class="progress" cx="60" cy="60" r="46"></circle>
+            </svg>
+            <div class="knob-value" id="bestever">--</div>
+          </div>
+        </div>
+        <div class="knob-card" data-key="lastshare">
+          <div class="knob-label">Last Share</div>
+          <div class="knob-ring">
+            <svg viewBox="0 0 120 120">
+              <circle class="track" cx="60" cy="60" r="46"></circle>
+              <circle class="progress" cx="60" cy="60" r="46"></circle>
+            </svg>
+            <div class="knob-value" id="lastshare">--</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="charts" id="charts"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
