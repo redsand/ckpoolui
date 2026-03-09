@@ -5,7 +5,11 @@
   "main": "server.js",
   "type": "commonjs",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "service:install": "node install-service.js",
+    "service:uninstall": "node uninstall-service.js",
+    "setup": "check-prerequisites.ps1",
+    "manage": "powershell -ExecutionPolicy Bypass -File manage-service.ps1"
   },
   "engines": {
     "node": ">=18"
